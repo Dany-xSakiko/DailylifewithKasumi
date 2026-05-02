@@ -1,4 +1,4 @@
-# 💕 Daily Life with Kasumi
+# Daily Life with Kasumi
 
 > *A short slice-of-life visual novel about spending time with Kasumi.*
 
